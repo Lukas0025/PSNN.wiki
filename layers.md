@@ -5,3 +5,5 @@ Layers are in PYSNN functions that change the input of the layer according to th
 * [Flatten](https://github.com/Lukas0025/PYSNN/wiki/Flatten-layer)
 * [Convolve](https://github.com/Lukas0025/PYSNN/wiki/Convolve-layer)
 * [Concat](https://github.com/Lukas0025/PYSNN/wiki/Concat-layer)
+* [Recurrent](https://github.com/Lukas0025/PYSNN/wiki/Recurrent-layer)
+* [Activation](https://github.com/Lukas0025/PYSNN/wiki/Activation-layer)
