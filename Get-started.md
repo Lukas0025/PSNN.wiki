@@ -1,11 +1,11 @@
 To create your own neural network, you first need to understand what they consist of.
 
-![neural network](https://raw.githubusercontent.com/Lukas0025/PYSNN/master/assets/basenetwork.svg?sanitize=true)
+![neural network](https://raw.githubusercontent.com/Lukas0025/PSNN/master/assets/basenetwork.svg?sanitize=true)
 
-The picture clearly shows that the neural network consists of individual layers that are interconnected. Next, we say that the number of outputs is determined by the properties of the last layer. In PYSNN, neural networks also consist of layers, this action occurs before the first use of the network and **cannot be changed after the first use of the network**.
+The picture clearly shows that the neural network consists of individual layers that are interconnected. Next, we say that the number of outputs is determined by the properties of the last layer. In PSNN, neural networks also consist of layers, this action occurs before the first use of the network and **cannot be changed after the first use of the network**.
 This code is used to initialize this network
 ```python
-from PYSNN import model, layers, activation
+from PSNN import model, layers, activation
 
 # here we define our model == neural network
 netmodel = model([
@@ -27,7 +27,7 @@ netmodel.create(
 we use learning to make our network able to do what we want it to do. Learning is done by giving the neural network inputs and outputs for these inputs. It should be noted that the **more samples (input and output) the better the neural network after learning will work better**.
 
 
-The neural network in PYSNN has two learning options, **BackPropagation** and **Evolution**. BackPropagation calculates an error for each output and then corrects the neural network using the error. Evolution works on the principle of creating N copies of a neural network and then adjusts the weights randomly on each copy and then selects the one that has the smaller error.
+The neural network in PSNN has two learning options, **BackPropagation** and **Evolution**. BackPropagation calculates an error for each output and then corrects the neural network using the error. Evolution works on the principle of creating N copies of a neural network and then adjusts the weights randomly on each copy and then selects the one that has the smaller error.
 
 in code first define learning samples
 ```python
@@ -67,4 +67,4 @@ we use predict when we want to use a neural network on some input and we want it
 netmodel.predict([1,1,0]) # this return output of neural network in numpy array
 ```
 
-more example code you can find in [/examples](https://github.com/Lukas0025/PYSNN/tree/master/examples) dir
+more example code you can find in [/examples](https://github.com/Lukas0025/PSNN/tree/master/examples) dir
