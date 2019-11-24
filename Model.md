@@ -2,13 +2,13 @@ Model is base class in lib. It allows you to merge individual layers and place t
 
 **init code:**
 ```python
-from PYSNN import model
+from PSNN import model
 
 mymodel = model(array of layers objects)
 ```
 **init exmaple:**
 ```python
-from PYSNN import model, layers, activation
+from PSNN import model, layers, activation
 
 netmodel = model([
   layers.dense(2, activation.sigmoid()),
