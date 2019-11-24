@@ -7,13 +7,13 @@
 ### Install from pip
 
 ```sh
-pip3 install PYSNN
+pip3 install PSNN
 ```
 
 ### Install from source
 
 ```
-git clone https://github.com/Lukas0025/PYSNN.git
-cd PYSNN
+git clone https://github.com/Lukas0025/PSNN.git
+cd PSNN
 make install
 ```
