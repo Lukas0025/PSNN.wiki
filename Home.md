@@ -1,11 +1,11 @@
-Welcome to the PYSNN wiki!
+Welcome to the PSNN wiki!
 
 **Start here!**
-* [how to install](https://github.com/Lukas0025/PYSNN/wiki/Install)
-* [my first network](https://github.com/Lukas0025/PYSNN/wiki/Get-started)
+* [how to install](https://github.com/Lukas0025/PSNN/wiki/Install)
+* [my first network](https://github.com/Lukas0025/PSNN/wiki/Get-started)
 
 **parts of lib**
-* [layers](https://github.com/Lukas0025/PYSNN/wiki/layers)
-* [loss functions](https://github.com/Lukas0025/PYSNN/wiki/Loss-functions)
-* [activation functions](https://github.com/Lukas0025/PYSNN/wiki/Activation-functions)
-* [model](https://github.com/Lukas0025/PYSNN/wiki/Model)
+* [layers](https://github.com/Lukas0025/PSNN/wiki/layers)
+* [loss functions](https://github.com/Lukas0025/PSNN/wiki/Loss-functions)
+* [activation functions](https://github.com/Lukas0025/PSNN/wiki/Activation-functions)
+* [model](https://github.com/Lukas0025/PSNN/wiki/Model)
