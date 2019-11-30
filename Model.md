@@ -26,7 +26,7 @@ netmodel = model([
 * `model.create(inputs)` - create network and define howmany inputs network have
 * `model.predict(inputs)` - do prediction with network on inputs
 * `model.clrmem()` - clear recurrent base memory
-* `model.mutate(rate)` - randomly mutate network with rate
+* `model.mutate(rate, layerNum = None)` - randomly mutate network with rate
 * `model.backPropagation(inputdata, target, lossfunc=MSE, rate=1)` - do back propagation with (one) inputdata and target for it 
 * `model.backPropagationFit(self, inputs, targets, lossfunc=MSE, dynRateFunc=None, rate=1, epochs=1, offset=0)` - do back propagation with inputs (array of input data) and targets (array of targets) for it 
 * `model.evolutionFit(self, inputs=None, targets=None, rate=1, replication=20, epochs=1, lossfunc=None, dynRateFunc=None, offset=0)` - do evolution learning with inputs (array of input data) and targets (array of targets) for it 
