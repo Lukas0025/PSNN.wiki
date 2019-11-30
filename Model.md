@@ -30,7 +30,7 @@ netmodel = model([
 * `model.backPropagation(inputdata, target, lossfunc=MSE, rate=1)` - do back propagation with (one) inputdata and target for it 
 * `model.backPropagationFit(self, inputs, targets, lossfunc=MSE, dynRateFunc=None, rate=1, epochs=1, offset=0)` - do back propagation with inputs (array of input data) and targets (array of targets) for it 
 * `model.evolutionFit(self, inputs=None, targets=None, rate=1, replication=20, epochs=1, lossfunc=None, dynRateFunc=None, offset=0)` - do evolution learning with inputs (array of input data) and targets (array of targets) for it 
-* `model.fit(self, inputs=None, targets=None, type="evolution", rate=1, replication=20, epochs=1, lossfunc=None, dynRateFunc=None, offset=0)` - do specific type ("evolution" or "backPropagation") of learning with inputs (array of input data) and targets (array of targets) for it
+* `model.fit(self, inputs=None, targets=None, type="evolution", rate=1, replication=20, epochs=1, lossfunc=None, dynRateFunc=None, offset=0)` - do specific type ("evolution", "layerEvolution" or "backPropagation") of learning with inputs (array of input data) and targets (array of targets) for it
 
 ### Variables inside
 * `model.debug = 0` - for debug network set 1, 2 or 3
