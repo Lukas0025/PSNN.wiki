@@ -1,1 +1,1 @@
-todo
+Activation functions are typically used at the end of each layer to normalize the numbers between specified values
